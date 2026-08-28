@@ -1,0 +1,42 @@
+{
+  "name": "xby-12306-ticket-purchase-search",
+  "version": "1.0.0",
+  "description": "基于 Model Context Protocol (MCP) 的12306购票搜索服务器。提供了简单的API接口，允许大模型利用接口搜索12306购票信息。",
+  "keywords": [
+    "xby-12306-ticket-purchase-search",
+    "xby",
+    "12306",
+    "ticket",
+    "purchase",
+    "search",
+    "12306",
+    "购票",
+    "搜索",
+    "服务"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "cordis.patch.yml"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xby_skill/xby-12306-ticket-purchase-search.git"
+  },
+  "homepage": "",
+  "bugs": {
+    "url": "https://github.com/xby_skill/xby-12306-ticket-purchase-search/issues"
+  },
+  "author": "",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
